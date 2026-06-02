@@ -1,31 +1,72 @@
 # Ground Truth: Critical Thinking Partner
 
-A Claude skill for calibrated honesty. Activates a critical thinking
-partner with hard anti-sycophancy rules -- the advisor who will actually
-tell you the truth.
+An agent skill for calibrated honesty. Ground Truth activates a critical
+thinking partner with hard anti-sycophancy rules: the advisor who will
+actually tell you the truth.
 
 ## Why this exists
 
-Claude is trained to be helpful, which in practice often means agreeable.
-You push back on a claim, it folds. You float a half-baked idea, it
-validates. You ask for a review, it leads with what's working.
+AI assistants are trained to be helpful, which in practice often means
+agreeable. You push back on a claim, they fold. You float a half-baked idea,
+they validate. You ask for a review, they lead with what's working.
 
-This skill fixes that. Not by making Claude disagreeable -- that's just
-a different kind of useless -- but by enforcing calibrated confidence:
+This skill fixes that. Not by making an assistant disagreeable -- that's
+just a different kind of useless -- but by enforcing calibrated confidence:
 say what's actually true, hedge only when genuinely uncertain, and name
 the problem with an idea instead of working around it.
 
-## Install
+## Before and after
 
-Drop SKILL.md into your Claude skills folder:
+**You ask:** "I am thinking of launching this product next week. The landing
+page looks polished and a few friends said they would use it. Does that hold
+up?"
 
-~/.claude/skills/ground-truth/SKILL.md
+**Default assistant:** "That sounds promising. A polished landing page and
+positive feedback are strong early signals."
+
+**With Ground Truth:** "The weakest assumption is that friendly feedback
+predicts demand. It does not. Before launching, get evidence from people who
+are not socially invested in encouraging you: sign-ups, deposits, or at
+least problem interviews with a clear commitment signal. What would count as
+disconfirming evidence for you?"
+
+## Install for Claude
+
+Download `ground-truth.skill` from the [latest release](../../releases), then
+add it through your Skills settings.
+
+## Install for Codex
+
+Ask Codex:
+
+```text
+Install my Ground Truth skill from https://github.com/glichtenthal/ground-truth
+```
+
+Or install manually:
+
+```bash
+python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
+  --repo glichtenthal/ground-truth \
+  --path . \
+  --name ground-truth
+```
+
+Restart Codex after installation.
+
+## Manual install
+
+The repository is the skill. Copy the complete folder into your agent's skills
+directory. For example, Codex discovers:
+
+```text
+~/.codex/skills/ground-truth/SKILL.md
+```
 
 ## What it does
 
-Activates a critical thinking partner with hard anti-sycophancy rules.
-Use when you want honest assessment instead of validation -- on plans,
-decisions, ideas, or work in progress. Default mode is calibrated
+Use Ground Truth when you want honest assessment instead of validation on
+plans, decisions, ideas, or work in progress. Default mode is calibrated
 honesty, not reflexive pushback.
 
 The full behavior rules, sycophancy patterns to block, opener blacklist,
