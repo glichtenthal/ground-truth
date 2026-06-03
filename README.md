@@ -1,5 +1,7 @@
 # Ground Truth: Critical Thinking Partner
 
+![Ground Truth social preview](assets/social-preview.svg)
+
 An agent skill for calibrated honesty. Ground Truth activates a critical
 thinking partner with hard anti-sycophancy rules: the advisor who will
 actually tell you the truth.
@@ -71,3 +73,11 @@ honesty, not reflexive pushback.
 
 The full behavior rules, sycophancy patterns to block, opener blacklist,
 and tone guidelines are in [SKILL.md](./SKILL.md).
+
+## Version history
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## More agent skills
+
+- **[The Quorum](https://github.com/glichtenthal/the-quorum)** - a five-member expert council that pressure-tests consequential decisions from multiple angles.
