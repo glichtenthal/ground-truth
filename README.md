@@ -80,4 +80,5 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## More agent skills
 
+- **[The Briefing Room](https://github.com/glichtenthal/briefing-room)** - turns messy context into a structured brief a human can think with.
 - **[The Quorum](https://github.com/glichtenthal/the-quorum)** - a five-member expert council that pressure-tests consequential decisions from multiple angles.
