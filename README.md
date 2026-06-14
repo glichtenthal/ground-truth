@@ -74,6 +74,14 @@ honesty, not reflexive pushback.
 The full behavior rules, sycophancy patterns to block, opener blacklist,
 and tone guidelines are in [SKILL.md](./SKILL.md).
 
+## Try it in three minutes
+
+Start with the worked quick demo:
+
+- [Quick demo: pressure-test an onboarding rebuild plan](examples/quick-demo.md)
+
+It shows a realistic plan, a copy-paste prompt, the expected critique shape, and the natural next step into Test Drive.
+
 ## Version history
 
 See [CHANGELOG.md](CHANGELOG.md).

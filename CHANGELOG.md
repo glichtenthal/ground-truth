@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1 - 2026-06-13
+
+- Added a quick-demo example with realistic input, copy-paste prompt, representative critique shape, and next-step guidance.
+- Updated README adoption path so new users can try the skill in three minutes.
+
 ## v1.0.1 - 2026-06-09
 
 - Added The Briefing Room to related agent skills now that the bundle includes three public skills.
