@@ -42,7 +42,7 @@ add it through your Skills settings.
 Ask Codex:
 
 ```text
-Install my Ground Truth skill from https://github.com/glichtenthal/ground-truth
+Install my Ground Truth skill from https://github.com/glichtenthal/ground-truth into ~/.agents/skills
 ```
 
 Or install manually:
@@ -51,8 +51,16 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/ground-truth \
   --path . \
-  --name ground-truth
+  --name ground-truth \
+  --dest ~/.agents/skills
 ```
+
+Codex 0.95.0 and newer loads user skills from `~/.agents/skills`. For Codex
+0.94.x and older, install the complete folder at `~/.codex/skills/ground-truth`
+instead.
+
+Do not install the skill in both locations. Duplicate-name skills can fail
+silently when invoked by bare name.
 
 Restart Codex after installation.
 
@@ -62,7 +70,7 @@ The repository is the skill. Copy the complete folder into your agent's skills
 directory. For example, Codex discovers:
 
 ```text
-~/.codex/skills/ground-truth/SKILL.md
+~/.agents/skills/ground-truth/SKILL.md
 ```
 
 ## What it does

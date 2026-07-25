@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2 - 2026-07-25
+
+- Adds a "When Not To Use" section routing to The Briefing Room, Test Drive, and The Quorum.
+- Clarifies one word in the description ("reassurance" rather than "validation") to distinguish it from Test Drive's use of "validate."
+- No change to when Ground Truth triggers.
+- Updates install instructions for the current user-skill location.
+
 ## v1.1 - 2026-06-13
 
 - Added a quick-demo example with realistic input, copy-paste prompt, representative critique shape, and next-step guidance.
