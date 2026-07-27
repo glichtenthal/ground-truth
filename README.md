@@ -42,7 +42,7 @@ add it through your Skills settings.
 Ask Codex:
 
 ```text
-Install my Ground Truth skill from https://github.com/glichtenthal/ground-truth into ~/.agents/skills
+Install Ground Truth v1.2 into ~/.agents/skills
 ```
 
 Or install manually:
@@ -51,8 +51,16 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/ground-truth \
   --path . \
+  --ref v1.2 \
+  --method download \
   --name ground-truth \
   --dest ~/.agents/skills
+```
+
+Already installed? The installer will not overwrite an existing copy. Move it first:
+
+```bash
+mv ~/.agents/skills/ground-truth ~/.agents/ground-truth-backup-$(date +%Y%m%d-%H%M%S)
 ```
 
 Codex 0.95.0 and newer loads user skills from `~/.agents/skills`. For Codex
