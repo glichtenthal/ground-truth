@@ -1,6 +1,6 @@
 # Ground Truth: Critical Thinking Partner
 
-![Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.](assets/social-preview.png)
+<img src="assets/social-preview.png" width="520" alt="Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.">
 
 An agent skill for calibrated honesty. Ground Truth activates a critical
 thinking partner with hard anti-sycophancy rules: the advisor who will
