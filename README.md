@@ -1,6 +1,6 @@
 # Ground Truth: Critical Thinking Partner
 
-![Ground Truth social preview](assets/social-preview.svg)
+![Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.](assets/social-preview.png)
 
 An agent skill for calibrated honesty. Ground Truth activates a critical
 thinking partner with hard anti-sycophancy rules: the advisor who will
@@ -34,7 +34,7 @@ disconfirming evidence for you?"
 
 ## Install for Claude
 
-Download `ground-truth.skill` from the [latest release](../../releases), then
+Download [ground-truth.skill](https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill), then
 add it through your Skills settings.
 
 ## Install for Codex
