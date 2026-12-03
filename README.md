@@ -32,6 +32,8 @@ are not socially invested in encouraging you: sign-ups, deposits, or at
 least problem interviews with a clear commitment signal. What would count as
 disconfirming evidence for you?"
 
+Using ChatGPT Work? [Download the skill and follow the install steps](https://glichtenthal.github.io/agent-skills/ground-truth/#install).
+
 ## Install for Claude
 
 Download [ground-truth.skill](https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill), then
